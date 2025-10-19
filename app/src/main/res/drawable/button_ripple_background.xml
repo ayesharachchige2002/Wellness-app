@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/water_blue_light">
+    <item>
+        <selector>
+            <!-- Pressed state -->
+            <item android:color="@color/water_blue_dark" android:state_pressed="true"/>
+            <!-- Default state -->
+            <item android:color="@color/water_blue"/>
+        </selector>
+    </item>
+</ripple>

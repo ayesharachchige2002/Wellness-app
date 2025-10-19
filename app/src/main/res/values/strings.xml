@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">Mate</string>
+    <string name="app_logo">App Logo</string>
+    <string name="wellness_icon">Wellness Icon</string>
+
+    <!-- Navigation -->
+    <string name="dashboard">Dashboard</string>
+    <string name="habits">Habits</string>
+    <string name="mood_journal">Mood Journal</string>
+    <string name="settings">Settings</string>
+    <string name="empty_habits">Empty habits illustration</string>
+    <string name="empty_mood">Empty mood entries illustration</string>
+    <string name="water_reminder">Water reminder</string>
+    <string name="reminder_interval">Reminder interval</string>
+    <string name="notifications">Notifications</string>
+
+
+    <!-- Common -->
+    <string name="add">Add</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="update">Update</string>
+    <string name="reset">Reset</string>
+
+    <!-- Mood Journal  -->
+    <string name="how_are_you_feeling">How are you feeling?</string>
+    <string name="mood_summary_title">My Mood Summary for the last week:\n\n</string>
+    <string name="mood_entry_format">%1$s: %2$s%3$s\n</string>
+    <string name="mood_note_format"> - %s</string>
+    <string name="share_mood_summary">Share Mood Summary</string>
+    <string name="mood_note_hint">How are you feeling?</string>
+    <string name="no_mood_entries">No Mood Entries Yet</string>
+    <string name="track_mood_patterns">Track your daily mood to see patterns over time</string>
+    <string name="select_emoji_warning">Please select an emoji before saving.</string>
+    <string name="delete_mood_entry">Delete Mood Entry</string>
+    <string name="delete_mood_confirmation">Are you sure you want to delete this mood entry?</string>
+    <string name="edit_mood">Edit Mood Entry</string>
+    <string name="mood_added_success">Mood added successfully! 🌟</string>
+    <string name="empty_mood_icon">Empty mood entries illustration</string>
+    <string name="add_mood_entry">Add new mood entry</string>
+
+
+    <!-- Habit Tracker-->
+    <string name="add_new_habit">Add New Habit</string>
+    <string name="edit_habit">Edit Habit</string>
+    <string name="delete_habit">Delete Habit</string>
+    <string name="habit_title_hint">Habit Title</string>
+    <string name="habit_description_hint">Description (Optional)</string>
+    <string name="daily_target_hint">Daily Target Count</string>
+    <string name="target_example">Example: Drink water 8 times, Walk 10,000 steps</string>
+    <string name="progress_format">%1$d/%2$d</string>
+    <string name="percentage_format">%d%%</string>
+    <string name="completion_status">🎉 Daily goal completed!</string>
+    <string name="delete_confirmation">Are you sure you want to delete \'%s\'?</string>
+    <string name="habits_count">%d habits completed</string>
+    <string name="completion_percentage">%d%%</string>
+
+    <!-- Settings-->
+    <string name="reset_all_data">Reset All Data</string>
+    <string name="reset_confirmation_message">This will delete all your habits and mood entries? This action cannot be undone.</string>
+    <string name="hydration_reminder">Hydration Reminder</string>
+    <string name="hydration_reminder_desc">Get reminders to drink water</string>
+    <string name="reminder_interval_desc">Minutes between reminders</string>
+    <string name="notifications_desc">Enable app notifications</string>
+
+    <!-- Dash greetings -->
+    <string name="good_morning">Good Morning!</string>
+    <string name="good_afternoon">Good Afternoon!</string>
+    <string name="good_evening">Good Evening!</string>
+    <string name="good_night">Good Night!</string>
+</resources>

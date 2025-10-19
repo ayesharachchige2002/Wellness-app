@@ -1,0 +1,77 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Wellness" parent="Theme.Material3.DayNight.NoActionBar">
+
+
+
+
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/water_blue</item>
+        <item name="colorPrimaryVariant">@color/water_blue_darker</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/water_blue_darker</item>
+
+
+
+    </style>
+
+    <style name="RoundedDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog.Centered">
+        <item name="android:windowBackground">@drawable/dialog_background</item>
+        <item name="buttonBarPositiveButtonStyle">@style/PositiveButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/NegativeButton</item>
+    </style>
+
+    <style name="PositiveButton" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/water_blue</item>
+    </style>
+
+    <style name="NegativeButton" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+
+    <!-- login -->
+    <style name="Theme.Wellness.Login" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/water_blue</item>
+        <item name="colorPrimaryVariant">@color/water_blue_darker</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/water_blue_darker</item>
+        <item name="android:navigationBarColor">@color/water_blue_darker</item>
+    </style>
+
+    <!-- splash -->
+    <style name="Theme.Wellness.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:statusBarColor">@color/water_blue</item>
+        <item name="android:navigationBarColor">@color/water_blue</item>
+    </style>
+
+    <!-- For Light Theme -->
+    <style name="CustomPopupMenu" parent="Widget.AppCompat.PopupMenu">
+        <item name="android:popupBackground">@color/white</item>
+    </style>
+
+    <style name="CustomOverflowMenuStyle" parent="Widget.AppCompat.PopupMenu.Overflow">
+        <item name="android:background">@color/white</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <!-- For Dark Theme Support -->
+    <style name="CustomPopupMenu.Dark" parent="Widget.AppCompat.PopupMenu">
+        <item name="android:popupBackground">@color/black</item>
+    </style>
+
+    <style name="CustomOverflowMenuStyle.Dark" parent="Widget.AppCompat.PopupMenu.Overflow">
+        <item name="android:background">@color/black</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+</resources>
